@@ -1,0 +1,29 @@
+## Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Local databases and secrets
+*.mdf
+*.ldf
+*.db
+appsettings.Local.json
+secrets.json
+
+## Test results
+TestResults/
+coverage/
+*.trx
