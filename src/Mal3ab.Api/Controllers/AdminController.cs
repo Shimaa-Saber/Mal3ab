@@ -16,4 +16,16 @@ public class AdminController(ISender sender) : ControllerBase
         await sender.Send(new ApproveVenueCommand(venueId), ct);
         return NoContent();
     }
+
+    [Route("api/owner")]
+    [Authorize(Roles = "Owner")]
+    public async Task <IActionResult> AcceptOnePllayer(Guid venueId, CancellationToken ct)
+    {
+        await sender.Send(new ApproveVenueCommand(venueId), ct);
+        return NoContent();
+    }
+
+
+
 }
+
