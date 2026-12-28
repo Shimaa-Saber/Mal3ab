@@ -1,4 +1,5 @@
 using Mal3ab.Application.Common.Interfaces;
+using Mal3ab.Infrastructure.Payments;
 using Mal3ab.Infrastructure.Persistence;
 using Mal3ab.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
@@ -22,6 +23,7 @@ public static class DependencyInjection
 
         services.Configure<JwtSettings>(configuration.GetSection(JwtSettings.SectionName));
         services.AddSingleton<ITokenService, TokenService>();
+        services.AddSingleton<IPaymentGateway, FakePaymentGateway>();
         return services;
     }
 }
